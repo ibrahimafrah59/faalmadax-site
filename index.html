@@ -209,6 +209,14 @@ html{scroll-padding-top:100px}
 .cf-status.err{color:#b42318}
 @media (max-width:760px){.contact-layout,.field-row{grid-template-columns:1fr}}
 .count{font-variant-numeric:tabular-nums}
+.grads-block{display:grid;gap:12px;padding:18px;border:2px solid var(--sand);border-radius:16px}
+.grads-block h3{font-size:1.2rem}
+.grads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grads figure{margin:0;display:grid;gap:8px;min-width:0}
+.grads-main{grid-column:1/-1}
+.grads img{width:100%;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:2px solid var(--sky);display:block}
+.grads figcaption{font-size:.9rem;color:var(--muted)}
+@media (max-width:760px){.grads{grid-template-columns:1fr}}
 </style>
 
 <div class="wrap">
@@ -282,6 +290,15 @@ html{scroll-padding-top:100px}
   <section id="gallery">
     <span class="eyebrow">Nolosha dugsiga · School life</span>
     <h2>A day at Faal Madax</h2>
+    <div class="grads-block" id="graduates">
+      <h3>Congratulations to our graduates · Hambalyo ardaydeena</h3>
+      <p>These Faal Madax students passed the government exam. We are proud of their hard work, and grateful to the teachers and supporters who helped them get here.</p>
+      <div class="grads">
+        <figure class="grads-main"><img src="graduates-staff.jpg" alt="Faal Madax graduates in yellow uniforms with two school staff members on a rooftop in Mogadishu" loading="lazy" width="1280" height="960"><figcaption>Our graduates with school staff</figcaption></figure>
+        <figure><img src="graduates-2.jpg" alt="Faal Madax graduates with a school staff member" loading="lazy" width="1280" height="960"><figcaption>Celebrating together</figcaption></figure>
+        <figure><img src="graduates-1.jpg" alt="Faal Madax graduates seated and standing in two rows" loading="lazy" width="1280" height="960"><figcaption>The graduating class</figcaption></figure>
+      </div>
+    </div>
     <div class="gallery">
       <figure><img src="assembly.jpg" alt="Students gathered in the school hall" loading="lazy" width="1400" height="788"><figcaption>Students gathered in the school hall</figcaption></figure>
       <figure><img src="bus.jpg" alt="Students in yellow uniforms riding to school" loading="lazy" width="765" height="1020"><figcaption>On the way to school</figcaption></figure>
